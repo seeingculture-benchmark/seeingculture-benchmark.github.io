@@ -19,32 +19,227 @@
   <meta name="twitter:description" content="EMNLP 2025 benchmark: VLMs answer culturally grounded questions about Southeast Asia, then segment the artifact as visual evidence.">
   <meta name="twitter:image" content="https://seeingculture-benchmark.github.io/static/images/og-card.jpg">
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "Dataset",
-    "name": "Seeing Culture Benchmark",
-    "alternateName": "SCB",
-    "description": "A benchmark for visual reasoning and grounding in cultural context: 1,065 images of 138 cultural artifacts across five categories from seven countries in Southeast Asia, with 3,178 multiple-choice questions and human-drawn segmentation masks. Models must first answer a culturally grounded question, then segment the relevant artifact as evidence of reasoning. Published at EMNLP 2025.",
-    "url": "https://seeingculture-benchmark.github.io/",
-    "sameAs": [
-      "https://huggingface.co/datasets/Multimedia-SMU/seeingculture-benchmark",
-      "https://aclanthology.org/2025.emnlp-main.1131/",
-      "https://arxiv.org/abs/2509.16517"
-    ],
-    "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
-    "isAccessibleForFree": true,
-    "keywords": ["vision-language models", "cultural reasoning", "visual grounding", "Southeast Asia", "benchmark", "VQA", "segmentation"],
-    "creator": [
-      {"@type": "Person", "name": "Burak Satar", "url": "https://buraksatar.github.io/"},
-      {"@type": "Person", "name": "Zhixin Ma"},
-      {"@type": "Person", "name": "Patrick Amadeus Irawan"},
-      {"@type": "Person", "name": "Wilfried Ariel Mulyawan"},
-      {"@type": "Person", "name": "Jing Jiang"},
-      {"@type": "Person", "name": "Ee-Peng Lim"},
-      {"@type": "Person", "name": "Chong-Wah Ngo"}
-    ],
-    "citation": "Satar, B., Ma, Z., Irawan, P. A., Mulyawan, W. A., Jiang, J., Lim, E.-P., Ngo, C.-W. (2025). Seeing Culture: A Benchmark for Visual Reasoning and Grounding. EMNLP 2025, pages 22227-22243."
-  }
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://seeingculture-benchmark.github.io/#website",
+      "url": "https://seeingculture-benchmark.github.io/",
+      "name": "Seeing Culture Benchmark",
+      "description": "Project site for the Seeing Culture Benchmark (SCB), EMNLP 2025.",
+      "inLanguage": "en",
+      "publisher": {
+        "@type": "Organization",
+        "name": "Singapore Management University",
+        "url": "https://www.smu.edu.sg/",
+        "department": {
+          "@type": "Organization",
+          "name": "School of Computing and Information Systems"
+        }
+      }
+    },
+    {
+      "@type": "Dataset",
+      "@id": "https://seeingculture-benchmark.github.io/#dataset",
+      "name": "Seeing Culture Benchmark",
+      "alternateName": [
+        "SCB",
+        "Seeing Culture"
+      ],
+      "description": "A benchmark for visual reasoning and grounding in cultural context: 1,065 images of 138 cultural artifacts across five categories (music, dance, game, wedding, celebration) from seven countries in Southeast Asia, with 3,178 multiple-choice questions and human-drawn segmentation masks. Models must first answer a culturally grounded question, then segment the relevant artifact as evidence of reasoning, so that a correct answer given for the wrong visual reason can be detected. Published at EMNLP 2025 (Main Conference).",
+      "url": "https://seeingculture-benchmark.github.io/",
+      "sameAs": [
+        "https://huggingface.co/datasets/Multimedia-SMU/seeingculture-benchmark",
+        "https://aclanthology.org/2025.emnlp-main.1131/",
+        "https://arxiv.org/abs/2509.16517",
+        "https://github.com/buraksatar/seeingculture"
+      ],
+      "identifier": [
+        "https://doi.org/10.18653/v1/2025.emnlp-main.1131",
+        "arXiv:2509.16517"
+      ],
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "isAccessibleForFree": true,
+      "version": "1.0",
+      "datePublished": "2025-11-05",
+      "dateModified": "2026-09-14",
+      "inLanguage": "en",
+      "keywords": [
+        "vision-language models",
+        "cultural reasoning",
+        "visual grounding",
+        "Southeast Asia",
+        "benchmark",
+        "visual question answering",
+        "segmentation",
+        "multimodal evaluation"
+      ],
+      "creator": [
+        {
+          "@type": "Person",
+          "name": "Burak Satar",
+          "url": "https://buraksatar.github.io/"
+        },
+        {
+          "@type": "Person",
+          "name": "Zhixin Ma",
+          "url": "https://zhixinma.github.io/"
+        },
+        {
+          "@type": "Person",
+          "name": "Patrick Amadeus Irawan"
+        },
+        {
+          "@type": "Person",
+          "name": "Wilfried Ariel Mulyawan"
+        },
+        {
+          "@type": "Person",
+          "name": "Jing Jiang"
+        },
+        {
+          "@type": "Person",
+          "name": "Ee-Peng Lim"
+        },
+        {
+          "@type": "Person",
+          "name": "Chong-Wah Ngo"
+        }
+      ],
+      "publisher": {
+        "@type": "Organization",
+        "name": "Singapore Management University",
+        "url": "https://www.smu.edu.sg/",
+        "department": {
+          "@type": "Organization",
+          "name": "School of Computing and Information Systems"
+        }
+      },
+      "spatialCoverage": [
+        {
+          "@type": "Place",
+          "name": "Cambodia"
+        },
+        {
+          "@type": "Place",
+          "name": "Indonesia"
+        },
+        {
+          "@type": "Place",
+          "name": "Malaysia"
+        },
+        {
+          "@type": "Place",
+          "name": "Myanmar"
+        },
+        {
+          "@type": "Place",
+          "name": "Philippines"
+        },
+        {
+          "@type": "Place",
+          "name": "Thailand"
+        },
+        {
+          "@type": "Place",
+          "name": "Vietnam"
+        }
+      ],
+      "measurementTechnique": [
+        "Multiple-choice visual question answering",
+        "Referring segmentation against human-drawn masks",
+        "Mean intersection over union (mIoU)"
+      ],
+      "variableMeasured": [
+        {
+          "@type": "PropertyValue",
+          "name": "Answer accuracy",
+          "description": "Proportion of culturally grounded multiple-choice questions answered correctly."
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Grounding mIoU",
+          "description": "Mean intersection over union between the model's segmentation and the human-drawn mask of the artifact the question is about."
+        }
+      ],
+      "includedInDataCatalog": {
+        "@type": "DataCatalog",
+        "name": "Hugging Face Datasets",
+        "url": "https://huggingface.co/datasets"
+      },
+      "distribution": [
+        {
+          "@type": "DataDownload",
+          "name": "Seeing Culture Benchmark on Hugging Face",
+          "contentUrl": "https://huggingface.co/datasets/Multimedia-SMU/seeingculture-benchmark",
+          "encodingFormat": "application/json"
+        }
+      ],
+      "citation": {
+        "@id": "https://seeingculture-benchmark.github.io/#article"
+      }
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://seeingculture-benchmark.github.io/#article",
+      "headline": "Seeing Culture: A Benchmark for Visual Reasoning and Grounding",
+      "name": "Seeing Culture: A Benchmark for Visual Reasoning and Grounding",
+      "author": [
+        {
+          "@type": "Person",
+          "name": "Burak Satar",
+          "url": "https://buraksatar.github.io/"
+        },
+        {
+          "@type": "Person",
+          "name": "Zhixin Ma",
+          "url": "https://zhixinma.github.io/"
+        },
+        {
+          "@type": "Person",
+          "name": "Patrick Amadeus Irawan"
+        },
+        {
+          "@type": "Person",
+          "name": "Wilfried Ariel Mulyawan"
+        },
+        {
+          "@type": "Person",
+          "name": "Jing Jiang"
+        },
+        {
+          "@type": "Person",
+          "name": "Ee-Peng Lim"
+        },
+        {
+          "@type": "Person",
+          "name": "Chong-Wah Ngo"
+        }
+      ],
+      "datePublished": "2025-11-05",
+      "inLanguage": "en",
+      "publication": "EMNLP 2025",
+      "isPartOf": {
+        "@type": "PublicationEvent",
+        "name": "Proceedings of the 2025 Conference on Empirical Methods in Natural Language Processing"
+      },
+      "pagination": "22227-22243",
+      "url": "https://aclanthology.org/2025.emnlp-main.1131/",
+      "sameAs": [
+        "https://arxiv.org/abs/2509.16517"
+      ],
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "DOI",
+        "value": "10.18653/v1/2025.emnlp-main.1131"
+      },
+      "about": {
+        "@id": "https://seeingculture-benchmark.github.io/#dataset"
+      }
+    }
+  ]
+}
   </script>
 
   <link rel="icon" href="./static/images/favicon.png">

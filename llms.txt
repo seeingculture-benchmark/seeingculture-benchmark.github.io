@@ -1,0 +1,74 @@
+# Seeing Culture Benchmark (SCB)
+
+> An image benchmark for visual reasoning and grounding in cultural context,
+> published at the EMNLP 2025 Main Conference. Models must answer a culturally
+> grounded question and then segment the artifact they reasoned about, so a
+> correct answer given for the wrong visual reason can be detected.
+
+Project page: https://seeingculture-benchmark.github.io/
+Explorer: https://seeingculture-benchmark.github.io/visualizer/explore.html
+Paper: https://aclanthology.org/2025.emnlp-main.1131/ (doi:10.18653/v1/2025.emnlp-main.1131)
+Preprint: https://arxiv.org/abs/2509.16517
+Data: https://huggingface.co/datasets/Multimedia-SMU/seeingculture-benchmark
+Code: https://github.com/buraksatar/seeingculture
+Licence: data CC BY-NC-SA 4.0; website CC BY-SA 4.0
+Contact: buraks@smu.edu.sg
+
+## What it contains
+
+- 1,065 images of 138 cultural artifacts from seven countries in Southeast Asia:
+  Cambodia, Indonesia, Malaysia, Myanmar, the Philippines, Thailand and Vietnam.
+- Five categories: music, dance, game, wedding, celebration.
+- 3,178 multiple-choice questions curated by human annotators.
+- Human-drawn segmentation masks for every question, used as grounding ground
+  truth.
+
+## The task
+
+Two stages, scored separately:
+
+1. Answer a culturally grounded multiple-choice question about the image.
+2. Segment the artifact the question is about. The model's region is scored by
+   intersection over union against the human-drawn mask.
+
+Ordinary accuracy cannot separate understanding from a lucky guess. Pairing each
+question with a mask can.
+
+## Key findings
+
+- A right answer is not enough. GPT-o3 answers 91.13% of across-culture
+  questions correctly, yet its grounding never surpasses 32.5 mean IoU.
+- Best accuracy and best grounding disagree. GPT-o3 leads every accuracy column
+  while Qwen2.5-VL-7B leads every mIoU column. Reasoning and grounding are
+  different skills.
+
+## Related
+
+- Cultural Moment Benchmark (CMB, EMNLP 2026), the video successor that carries
+  the same design into video and adds free-form temporal localization:
+  https://culturalmoment-benchmark.github.io/
+- First author's homepage: https://buraksatar.github.io/
+
+## Leaderboard and submissions
+
+The project page hosts a leaderboard and an interactive dataset explorer.
+External submissions are open; see the Submit section of
+https://seeingculture-benchmark.github.io/
+
+## Citation
+
+@inproceedings{satar-etal-2025-seeing,
+  title = "Seeing Culture: A Benchmark for Visual Reasoning and Grounding",
+  author = "Satar, Burak and Ma, Zhixin and Irawan, Patrick Amadeus and
+            Mulyawan, Wilfried Ariel and Jiang, Jing and Lim, Ee-Peng and
+            Ngo, Chong-Wah",
+  booktitle = "Proceedings of the 2025 Conference on Empirical Methods in Natural Language Processing",
+  month = nov,
+  year = "2025",
+  address = "Suzhou, China",
+  publisher = "Association for Computational Linguistics",
+  url = "https://aclanthology.org/2025.emnlp-main.1131/",
+  doi = "10.18653/v1/2025.emnlp-main.1131",
+  pages = "22227--22243",
+  ISBN = "979-8-89176-332-6"
+}
