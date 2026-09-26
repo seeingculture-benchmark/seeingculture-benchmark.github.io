@@ -44,7 +44,7 @@ question with a mask can.
 
 ## Related
 
-- Cultural Moment Benchmark (CMB, EMNLP 2026), the video successor that carries
+- Cultural Moment Benchmark (CMB, EMNLP 2026 Oral), the video successor that carries
   the same design into video and adds free-form temporal localization:
   https://culturalmoment-benchmark.github.io/
 - First author's homepage: https://buraksatar.github.io/
